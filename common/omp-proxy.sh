@@ -1,1 +1,0 @@
-headroom proxy --port 8787 --anthropic-api-url https://api.deepseek.com/anthropic
